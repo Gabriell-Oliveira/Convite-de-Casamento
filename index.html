@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Amanda e Gabriel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Mrs+Saint+Delafield&family=Allura&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="sprig" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4"
+            stroke-linecap="round">
+            <path d="M6 58C18 44 30 30 40 8" />
+            <path d="M14 48c-6-2-9-7-8-12 6 1 9 6 8 12zM14 48c3-5 9-7 14-5-3 5-9 7-14 5z" />
+            <path d="M22 37c-6-3-8-8-6-13 6 2 8 7 6 13zM22 37c4-4 10-5 14-2-4 4-10 5-14 2z" />
+            <path d="M30 25c-5-4-6-9-3-13 5 3 6 8 3 13zM30 25c4-4 9-4 13-1-4 4-9 4-13 1z" />
+        </symbol>
+        <symbol id="heart" viewBox="0 0 24 24">
+            <path fill="currentColor"
+                d="M12 21s-7.5-4.6-9.5-9.3C1 8.2 3.2 4.5 6.9 4.5c2.1 0 3.6 1.1 5.1 3 1.5-1.9 3-3 5.1-3 3.7 0 5.9 3.7 4.4 7.2C19.5 16.4 12 21 12 21z" />
+        </symbol>
+    </svg>
+
+    <nav id="nav">
+        <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><svg width="22" height="22"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg></button>
+        <div class="links" id="links">
+            <a href="#home">Home</a>
+            <a href="#programacao">Programação</a>
+            <a href="#presenca">Confirmação de presença</a>
+            <a href="#presentes">Lista de presentes</a>
+            <a href="#mensagem">Mensagem</a>
+        </div>
+        <a class="brand" href="#home" aria-label="Amanda e Gabriel — início"></a>
+    </nav>
+
+    <header id="home">
+        <img class="photo" src="church.jpg"
+            alt="Igreja do Santíssimo Sacramento, no Condomínio Espiritual Uirapuru, vista de frente">
+        <div class="fade">
+            <svg class="crest" viewBox="0 0 160 128" aria-hidden="true">
+                <g color="var(--wine)">
+                    <path
+                        d="M71.3,111.2 L68.5,110.7 L65.7,109.9 L63.0,109.0 L60.3,108.0 L57.7,106.7 L55.2,105.4 L52.7,103.9 L50.3,102.2 L48.1,100.5 L45.9,98.6 L43.9,96.5 L41.9,94.4 L40.1,92.2 L38.5,89.8 L36.9,87.4 L35.5,84.9 L34.3,82.3 L33.2,79.6 L32.3,76.9 L31.5,74.1 L30.9,71.3 L30.4,68.4 L30.1,65.6 L30.0,62.7 L30.0,59.8 L30.3,56.9 L30.6,54.1 L31.2,51.3 L31.9,48.5 L32.7,45.7 L33.7,43.0 L34.9,40.4 L36.2,37.8 L37.7,35.4 L39.3,33.0 L41.0,30.7 L42.9,28.5 L44.9,26.4 L47.0,24.4 L49.2,22.6"
+                        fill="none" stroke="currentColor" stroke-width="1.3" />
+                    <ellipse cx="64.5" cy="109.6" rx="7" ry="2.6" transform="rotate(-200 64.5 109.6) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="64.5" cy="109.6" rx="7" ry="2.6" transform="rotate(-124 64.5 109.6) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="49.4" cy="101.6" rx="7" ry="2.6" transform="rotate(-180 49.4 101.6) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="49.4" cy="101.6" rx="7" ry="2.6" transform="rotate(-104 49.4 101.6) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="37.9" cy="89.0" rx="7" ry="2.6" transform="rotate(-161 37.9 89.0) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="37.9" cy="89.0" rx="7" ry="2.6" transform="rotate(-85 37.9 89.0) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="31.3" cy="73.2" rx="7" ry="2.6" transform="rotate(-141 31.3 73.2) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="31.3" cy="73.2" rx="7" ry="2.6" transform="rotate(-65 31.3 73.2) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="30.3" cy="56.2" rx="7" ry="2.6" transform="rotate(-121 30.3 56.2) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="30.3" cy="56.2" rx="7" ry="2.6" transform="rotate(-45 30.3 56.2) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="35.2" cy="39.8" rx="7" ry="2.6" transform="rotate(-102 35.2 39.8) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="35.2" cy="39.8" rx="7" ry="2.6" transform="rotate(-26 35.2 39.8) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="45.3" cy="26.0" rx="7" ry="2.6" transform="rotate(-82 45.3 26.0) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="45.3" cy="26.0" rx="7" ry="2.6" transform="rotate(-6 45.3 26.0) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <path
+                        d="M88.7,111.2 L91.5,110.7 L94.3,109.9 L97.0,109.0 L99.7,108.0 L102.3,106.7 L104.8,105.4 L107.3,103.9 L109.7,102.2 L111.9,100.5 L114.1,98.6 L116.1,96.5 L118.1,94.4 L119.9,92.2 L121.5,89.8 L123.1,87.4 L124.5,84.9 L125.7,82.3 L126.8,79.6 L127.7,76.9 L128.5,74.1 L129.1,71.3 L129.6,68.4 L129.9,65.6 L130.0,62.7 L130.0,59.8 L129.7,56.9 L129.4,54.1 L128.8,51.3 L128.1,48.5 L127.3,45.7 L126.3,43.0 L125.1,40.4 L123.8,37.8 L122.3,35.4 L120.7,33.0 L119.0,30.7 L117.1,28.5 L115.1,26.4 L113.0,24.4 L110.8,22.6"
+                        fill="none" stroke="currentColor" stroke-width="1.3" />
+                    <ellipse cx="95.5" cy="109.6" rx="7" ry="2.6" transform="rotate(-56 95.5 109.6) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="95.5" cy="109.6" rx="7" ry="2.6" transform="rotate(20 95.5 109.6) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="110.6" cy="101.6" rx="7" ry="2.6" transform="rotate(-76 110.6 101.6) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="110.6" cy="101.6" rx="7" ry="2.6" transform="rotate(0 110.6 101.6) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="122.1" cy="89.0" rx="7" ry="2.6" transform="rotate(-95 122.1 89.0) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="122.1" cy="89.0" rx="7" ry="2.6" transform="rotate(-19 122.1 89.0) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="128.7" cy="73.2" rx="7" ry="2.6" transform="rotate(-115 128.7 73.2) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="128.7" cy="73.2" rx="7" ry="2.6" transform="rotate(-39 128.7 73.2) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="129.7" cy="56.2" rx="7" ry="2.6" transform="rotate(-135 129.7 56.2) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="129.7" cy="56.2" rx="7" ry="2.6" transform="rotate(-59 129.7 56.2) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="124.8" cy="39.8" rx="7" ry="2.6" transform="rotate(-154 124.8 39.8) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="124.8" cy="39.8" rx="7" ry="2.6" transform="rotate(-78 124.8 39.8) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="114.7" cy="26.0" rx="7" ry="2.6" transform="rotate(-174 114.7 26.0) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                    <ellipse cx="114.7" cy="26.0" rx="7" ry="2.6" transform="rotate(-98 114.7 26.0) translate(6 0)"
+                        fill="currentColor" opacity=".9" />
+                </g>
+                <circle cx="80" cy="62" r="40" fill="#fbf3ea" stroke="#c9a396" />
+                <image href="logo.png" x="52" y="34" width="56" height="56" />
+                <use href="#heart" x="74" y="112" width="12" height="12" color="var(--wine)" />
+            </svg>
+            <p class="script names">Amanda <span class="e">&amp;</span> Gabriel</p>
+            <div class="divider"><svg width="16" height="16">
+                    <use href="#heart" />
+                </svg></div>
+            <p class="when">08 de outubro de 2028 · 16h</p>
+            <p class="where">Igreja do Santíssimo Sacramento<br>Condomínio Espiritual Uirapuru · Fortaleza, CE</p>
+            <div class="row" style="margin-top:22px">
+                <a class="btn" href="#presenca">Confirmar presença</a>
+                <a class="btn ghost" style="background:color-mix(in srgb,var(--bg) 70%,transparent)"
+                    href="https://www.google.com/maps/search/?api=1&query=Igreja+do+Sant%C3%ADssimo+Sacramento+Condom%C3%ADnio+Espiritual+Uirapuru+Fortaleza"
+                    target="_blank" rel="noopener">Ver no mapa</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page" id="programacao">
+            <div class="frame">
+                <svg class="c tl">
+                    <use href="#sprig" />
+                </svg><svg class="c tr">
+                    <use href="#sprig" />
+                </svg><svg class="c bl">
+                    <use href="#sprig" />
+                </svg><svg class="c br">
+                    <use href="#sprig" />
+                </svg>
+                <h2>Programação</h2>
+                <p class="sub">Faltam poucos dias para dizermos “sim”. Contando cada segundo:</p>
+                <div class="count" id="count" aria-live="off">
+                    <div><b id="cd-d">0</b><span>dias</span></div>
+                    <div><b id="cd-h">00</b><span>horas</span></div>
+                    <div><b id="cd-m">00</b><span>minutos</span></div>
+                    <div><b id="cd-s">00</b><span>segundos</span></div>
+                </div>
+                <ol class="sched">
+                    <li><time>15h30</time>
+                        <div><strong>Chegada dos convidados</strong><small>Recepção na Igreja do Santíssimo
+                                Sacramento</small></div>
+                    </li>
+                    <li><time>16h</time>
+                        <div><strong>Cerimônia religiosa</strong><small>Celebração do matrimônio</small></div>
+                    </li>
+                    <li><time>17h15</time>
+                        <div><strong>Cumprimentos e fotos</strong><small>No gramado em frente à igreja</small></div>
+                    </li>
+                    <li><time>18h</time>
+                        <div><strong>Recepção</strong><small>Jantar, brinde e muita festa</small></div>
+                    </li>
+                </ol>
+                <div class="row">
+                    <a class="btn" id="gcal" target="_blank" rel="noopener">Salvar no Google Agenda</a>
+                    <a class="btn ghost" id="ocal" target="_blank" rel="noopener">Outlook / Hotmail</a>
+                    <button class="btn ghost" id="ics" hidden>iPhone / Apple (.ics)</button>
+                </div>
+                <p class="note">Horários ilustrativos — ajustem com o roteiro definitivo.</p>
+            </div>
+        </section>
+
+        <section class="page" id="presenca">
+            <div class="frame">
+                <svg class="c tl">
+                    <use href="#sprig" />
+                </svg><svg class="c tr">
+                    <use href="#sprig" />
+                </svg><svg class="c bl">
+                    <use href="#sprig" />
+                </svg><svg class="c br">
+                    <use href="#sprig" />
+                </svg>
+                <h2>Confirmação de presença</h2>
+                <p class="sub">Sua presença é o nosso maior presente. Por favor, confirme até 08 de setembro de 2028.
+                </p>
+                <form id="rsvp" novalidate>
+                    <label>Seu nome completo<input id="r-name" autocomplete="name" required
+                            placeholder="Ex.: Maria da Silva"></label>
+                    <div>
+                        <p style="margin:0 0 6px;font-weight:600">Você vai ao casamento?</p>
+                        <div class="choices">
+                            <label class="choice"><input type="radio" name="go" value="sim"><span>Sim, estarei
+                                    lá!</span></label>
+                            <label class="choice"><input type="radio" name="go" value="nao"><span>Infelizmente não
+                                    poderei</span></label>
+                        </div>
+                    </div>
+                    <label id="qty-wrap">Quantas pessoas vão (contando com você)?
+                        <select id="r-qty">
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5</option>
+                            <option>6</option>
+                        </select>
+                    </label>
+                    <label><span>Telefone / WhatsApp <span
+                                style="font-weight:400;color:var(--soft)">(opcional)</span></span><input id="r-tel"
+                            type="tel" autocomplete="tel" inputmode="tel" placeholder="(85) 9 0000-0000"></label>
+                    <p class="err" id="r-err" role="alert"></p>
+                    <button class="btn" type="submit" id="r-btn">Enviar confirmação</button>
+                </form>
+                <div class="card" id="r-done" hidden></div>
+            </div>
+        </section>
+
+        <section class="page" id="presentes">
+            <div class="frame">
+                <svg class="c tl">
+                    <use href="#sprig" />
+                </svg><svg class="c tr">
+                    <use href="#sprig" />
+                </svg><svg class="c bl">
+                    <use href="#sprig" />
+                </svg><svg class="c br">
+                    <use href="#sprig" />
+                </svg>
+                <h2>Lista de presentes</h2>
+                <p class="sub">Escolha um item e presenteie via Pix. Na mensagem do Pix, escreva para qual presente vai
+                    o valor — assim sabemos agradecer direitinho.</p>
+                <div class="soon"><svg width="18" height="18" style="color:var(--wine);flex:none">
+                        <use href="#heart" />
+                    </svg>A lista completa do nosso enxoval chega em breve por aqui.</div>
+                <div class="tabs" role="tablist">
+                    <button role="tab" aria-selected="true" data-t="casa">Para a casa</button>
+                    <button role="tab" aria-selected="false" data-t="contas">Ajuda nas contas</button>
+                </div>
+                <div class="gifts" id="gifts"></div>
+            </div>
+        </section>
+
+        <section class="page" id="mensagem">
+            <div class="frame">
+                <svg class="c tl">
+                    <use href="#sprig" />
+                </svg><svg class="c tr">
+                    <use href="#sprig" />
+                </svg><svg class="c bl">
+                    <use href="#sprig" />
+                </svg><svg class="c br">
+                    <use href="#sprig" />
+                </svg>
+                <h2>Deixe sua mensagem</h2>
+                <p class="sub">Um conselho, uma lembrança, uma oração. Vamos guardar cada palavra com carinho.</p>
+                <form id="msg" novalidate>
+                    <label>Seu nome<input id="m-name" autocomplete="name" placeholder="Como você quer assinar"></label>
+                    <label>Mensagem<textarea id="m-text" maxlength="800"
+                            placeholder="Escreva para Amanda e Gabriel…"></textarea></label>
+                    <p class="err" id="m-err" role="alert"></p>
+                    <button class="btn" type="submit" id="m-btn">Enviar mensagem</button>
+                </form>
+                <div class="card" id="m-done" hidden></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <blockquote>“Por essa razão, o homem deixará pai e mãe e se unirá à sua mulher, e eles se tornarão uma só
+            carne.”</blockquote>
+        <div style="font-size:15px;opacity:.8">Gênesis 2:24</div>
+        <p class="script" style="margin:18px 0 0">Amanda e Gabriel</p>
+    </footer>
+
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="g-title">
+        <div class="sheet">
+            <button class="x" id="g-close" aria-label="Fechar">×</button>
+            <h3 id="g-title">Presente</h3>
+            <p style="text-align:center;margin:4px 0 14px"><span id="g-name" class="tag"></span> · <b id="g-price"></b>
+            </p>
+            <p style="margin:0;font-weight:600">Chave Pix (e-mail)</p>
+            <div class="pix"><code id="g-key"></code><button class="btn" data-copy="key">Copiar</button></div>
+            <ol>
+                <li>Abra o app do seu banco e escolha <b>Pix com chave e-mail</b>.</li>
+                <li>Digite o valor que desejar (sugestão: <b id="g-price2"></b>).</li>
+                <li>No campo <b>mensagem / descrição do Pix</b>, escreva:</li>
+            </ol>
+            <div class="pix"><code id="g-msg"></code><button class="btn" data-copy="msg">Copiar</button></div>
+            <p class="note" style="margin-top:4px">Favorecido: Gabriel · chave de exemplo até a chave real ser
+                cadastrada.</p>
+        </div>
+    </div>
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
